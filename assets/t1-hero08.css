@@ -1,0 +1,53 @@
+/* Literal T1-A hero declarations from snapshot10, scoped to Home. */
+body.testtreu-home .hero h1,body.testtreu-home .hero h2,body.testtreu-home .hero h3,body.testtreu-home .hero p{margin-top:0}
+body.testtreu-home .hero h1,body.testtreu-home .hero h2,body.testtreu-home .hero h3{line-height:1.1;letter-spacing:-.045em}
+body.testtreu-home .hero h1{font-size:clamp(2.7rem,5.9vw,5.6rem);max-width:15ch;font-weight:720;margin-bottom:25px}
+body.testtreu-home .hero h1 em{font-style:normal;color:var(--teal)}
+body.testtreu-home .hero h2{font-size:clamp(1.8rem,3.1vw,3rem);max-width:23ch;font-weight:650;margin-bottom:24px}
+body.testtreu-home .hero h3{font-size:1.35rem;line-height:1.25}
+body.testtreu-home .hero p{margin-bottom:19px}
+body.testtreu-home .hero{padding:72px 0 66px;border-bottom:1px solid var(--line)}
+body.testtreu-home .hero-with-art{display:grid;grid-template-columns:1.2fr 1fr;gap:55px;align-items:center;min-height:590px}
+body.testtreu-home .hero .eyebrow{font-size:.71rem;color:var(--teal);font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin-bottom:18px}
+body.testtreu-home .hero .lead{color:var(--muted);font-size:1.06rem;max-width:56ch;line-height:1.75;margin-bottom:27px}
+body.testtreu-home .hero .actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+body.testtreu-home .hero .button{display:inline-flex;align-items:center;justify-content:center;gap:20px;padding:13px 19px;min-height:49px;background:var(--teal);color:white;text-decoration:none;border:1px solid var(--teal);border-radius:8px;font-size:.86rem;font-weight:700}
+body.testtreu-home .hero .button:hover:not(:disabled){background:var(--deep);border-color:var(--deep)}
+body.testtreu-home .hero .button.secondary{color:var(--deep);background:transparent}
+body.testtreu-home .hero .button.secondary:hover:not(:disabled){background:var(--mint)}
+body.testtreu-home .hero .button span{font-size:1.1rem}
+body.testtreu-home .hero-art{position:relative;min-height:425px;overflow:hidden;background:var(--mint);border-radius:4px 85px 4px 4px;padding:40px 30px}
+body.testtreu-home .hero .art-orbit{position:absolute;top:-120px;left:95px;width:390px;height:390px;border:1px solid #7ca99e;border-radius:50%}
+body.testtreu-home .hero .art-small{position:relative;display:block;color:var(--deep);font-size:.7rem;font-weight:800;letter-spacing:.2em;margin-top:10px}
+body.testtreu-home .hero .art-word{position:relative;display:block;font-size:3.45rem;letter-spacing:-.07em;line-height:1.25;margin-top:14px;font-weight:800}
+body.testtreu-home .hero .stairs{position:absolute;bottom:38px;left:35px;height:175px;display:flex;gap:12px;align-items:end}
+body.testtreu-home .hero .stairs i{width:74px;height:58px;background:var(--gold);border-radius:3px 3px 0 0}
+body.testtreu-home .hero .stairs i:nth-child(2){height:115px;background:#8db6a7}
+body.testtreu-home .hero .stairs i:nth-child(3){height:175px;background:var(--teal)}
+body.testtreu-home .hero .art-stamp{position:absolute;bottom:60px;right:25px;color:var(--deep);border:1px solid #79a79b;border-radius:50%;width:98px;height:98px;display:flex;align-items:center;justify-content:center;flex-direction:column;font-size:2rem;font-weight:500;line-height:1.15;transform:rotate(9deg)}
+body.testtreu-home .hero .art-stamp small{font-size:.55rem;letter-spacing:.12em}
+@media(max-width:950px){body.testtreu-home .hero-with-art{gap:28px}
+body.testtreu-home .hero-art{min-height:375px;padding-left:22px}
+body.testtreu-home .hero .art-word{font-size:2.8rem}
+body.testtreu-home .hero .stairs{left:22px;gap:9px}
+body.testtreu-home .hero .stairs i{width:60px}
+body.testtreu-home .hero .art-stamp{right:14px;width:76px;height:76px;font-size:1.5rem}}
+@media(max-width:760px){body.testtreu-home .hero{padding:43px 0 40px}
+body.testtreu-home .hero-with-art{display:block;min-height:0}
+body.testtreu-home .hero h1{font-size:clamp(2.7rem,11vw,4.3rem);max-width:17ch}
+body.testtreu-home .hero .lead{font-size:1rem}
+body.testtreu-home .hero-art{min-height:320px;margin-top:35px}
+body.testtreu-home .hero .art-word{font-size:3.3rem}
+body.testtreu-home .hero .stairs{height:150px;left:30px}
+body.testtreu-home .hero .stairs i{width:67px}
+body.testtreu-home .hero .stairs i:nth-child(3){height:145px}
+body.testtreu-home .hero .stairs i:nth-child(2){height:100px}
+body.testtreu-home .hero .art-stamp{bottom:65px;right:35px;width:88px;height:88px}
+body.testtreu-home .hero .actions{gap:10px}
+body.testtreu-home .hero .button{gap:12px;font-size:.82rem;padding:12px 15px}}
+@media print{body.testtreu-home .hero .actions{display:none}
+body.testtreu-home .hero{padding:20px 0}
+body.testtreu-home .hero-art{min-height:230px}
+body.testtreu-home .hero-with-art{display:block}
+body.testtreu-home .hero h1{font-size:38pt}}
+body.testtreu-home .hero .actions [data-ab-target]{width:252px;max-width:100%;justify-content:space-between}
