@@ -32,4 +32,5 @@ document.querySelectorAll('[data-school-course]').forEach(link => {
   if (approvedURL) link.href = approvedURL;
 });
 
-// Local review: selected T1-A and T2-B components stay fixed for every URL query.
+// Besuch aus einem Beitrag (?von=instagram, ?von=tiktok, ?von=linkedin): ruhige Ansicht ohne Menue, mit einer Aktion.
+if (new URLSearchParams(window.location.search).has('von')) document.documentElement.classList.add('kampagne17');

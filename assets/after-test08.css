@@ -1,5 +1,5 @@
 
-/* Lokale Vorschau 07.12.2026: Karte "Deine Lehrerin". Nicht veroeffentlicht. */
+/* Karte "Deine Lehrerin" */
 .teacher{padding-top:0}
 .teacher-card{display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:28px 34px;box-shadow:0 10px 30px rgba(22,54,61,.06)}
 .teacher-photo{width:136px;height:136px;border-radius:50%;overflow:hidden;background:var(--mint);box-shadow:0 0 0 5px var(--white),0 0 0 6px var(--line)}
@@ -11,13 +11,10 @@
 .teacher-line strong{color:var(--deep)}
 @media(max-width:640px){.teacher-card{grid-template-columns:1fr;gap:18px;padding:22px}.teacher-photo{width:108px;height:108px}}
 
-/* Current non-hero accessibility refinements; historic hero geometry is untouched. */
 .header nav a,.path-cta,.footer nav a,.fine,.source-note,.section .eyebrow,.card .eyebrow{font-size:.875rem}
 .footer nav a,.teacher-more{display:inline-flex;align-items:center;min-height:44px}
 .header nav a{min-height:44px;display:inline-flex;align-items:center}
 .teacher-more{font-size:.875rem;font-weight:650;margin-top:12px}
-/* At1000x800 the unchanged desktop header is140px:37px notice +103px header.
-   This outside-hero wrapper keeps the NEW module below800px without stretching the hero. */
 body.testtreu-home .tested-viewport08{min-height:660px}
 .depth-section08{padding:32px 0 42px;border-bottom:1px solid var(--line)}
 .depth-panel08{display:grid;grid-template-columns:150px minmax(0,1fr)auto;gap:28px;align-items:center;padding:30px;border:1px solid var(--line);border-radius:20px;background:#fff}
@@ -41,7 +38,7 @@ body.testtreu-home .tested-viewport08{min-height:660px}
 @media(prefers-reduced-motion:reduce){.price-cube08,.depth-cta08{animation:none;transition:none}.depth-cta08:hover{transform:translateY(-2px)}html{scroll-behavior:auto}}
 @media print{body.testtreu-home .tested-viewport08{min-height:0}.depth-stage08,.depth-cta08{display:none}.depth-panel08{display:block}}
 
-/* User refinement08: visible red value accent and preparation steps outside tested heroes. */
+/* Zeiten und Anfrage in drei Schritten */
 .depth-times08{font-weight:650;color:var(--ink);max-width:49ch}
 .request-checks08{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin:0;padding:0 0 0 1.4rem}
 .request-checks08 li{min-width:0;padding:16px 0 0;border-top:2px solid var(--teal);color:var(--muted)}
@@ -50,7 +47,7 @@ body.testtreu-home .tested-viewport08{min-height:660px}
 @media(max-width:760px){.request-checks08{grid-template-columns:1fr;gap:22px}}
 
 
-/* Upgraded 6-face continuously rotating 3D Price Cube (CSP-compliant in external CSS!) */
+/* Preiswuerfel */
 .depth-stage08 { perspective: 720px; min-height: 158px; }
 .price-cube08 {
   width: 90px; height: 90px;
@@ -87,10 +84,10 @@ body.testtreu-home .tested-viewport08{min-height:660px}
   .price-cube08 { animation: none !important; transform: rotateX(-18deg) rotateY(-28deg); }
 }
 
-body.testtreu-home .hero .actions [data-ab-target] { width: auto; min-width: 210px; }
+body.testtreu-home .hero .actions [data-hauptweg] { width: auto; min-width: 210px; }
 
 
-/* === NextStep-Final-09: Tactile polish, ÖPNV card, Pausen/Atmosphäre & Bedarf section (100% CSP-clean) === */
+/* Karten, Anreise, Pausen, Bedarf */
 .card, .path, .location-photo, .depth-panel08, .bedarf-box09, .transit-grid09 {
   transition: transform .24s ease, box-shadow .24s ease, border-color .24s ease;
 }
@@ -141,7 +138,7 @@ body.testtreu-home .hero .actions [data-ab-target] { width: auto; min-width: 210
 }
 
 
-/* === NextStep Visual Storytelling (3 Stepping Stones + Kaffeeklatsch + Trust Stars) === */
+/* Drei Kurszeiten und Kaffeeklatsch */
 .star-accent09 { color: #bb8739; font-style: normal; margin-right: 4px; }
 .journey-card09 {
   display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1.05fr); gap: 30px;

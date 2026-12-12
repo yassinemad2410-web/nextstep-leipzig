@@ -17,7 +17,7 @@
 
 .course-options .course-action{margin-top:24px;margin-bottom:24px}.course-options+.notice{margin-top:32px}
 
-/* Lokaler Entwurf: Preis und Zusatzkosten früh klären. Nicht veröffentlicht oder neu getestet. */
+/* Preis und Zusatzkosten */
 .hero-price{min-width:0;background:var(--mint);border:1px solid #a5bdb2;border-radius:4px 48px 4px 4px;padding:32px}
 .hero-price .eyebrow{font-size:.875rem;letter-spacing:.08em;margin-bottom:16px}
 .hero-price h2{font-size:clamp(3.2rem,6vw,4.6rem);line-height:1;margin:0 0 10px;color:var(--deep)}
@@ -30,7 +30,7 @@
 .hero-price-link{display:inline-flex;align-items:center;min-height:44px;font-size:1rem;font-weight:650;text-decoration:underline}
 @media(max-width:760px){.hero-price{margin-top:30px;padding:24px}}
 
-/* Lokale Vorschau 07.12.2026: Karte "Deine Lehrerin". Nicht veroeffentlicht. */
+/* Karte "Deine Lehrerin" */
 .teacher{padding-top:0}
 .teacher-card{display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:28px 34px;box-shadow:0 10px 30px rgba(22,54,61,.06)}
 .teacher-photo{width:136px;height:136px;border-radius:50%;overflow:hidden;background:var(--mint);box-shadow:0 0 0 5px var(--white),0 0 0 6px var(--line)}

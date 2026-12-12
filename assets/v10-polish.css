@@ -1,0 +1,175 @@
+/* Ergaenzungen zu site.css */
+
+/* 1) Kurs auf einen Blick */
+.value-strip10 {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px;
+  margin-top: 22px; padding-top: 20px; border-top: 1px dashed #c4d7cf;
+}
+.val-pill10 {
+  background: linear-gradient(145deg, #f8fcf9, #eef6f2);
+  border: 1px solid #c7ddd4; border-radius: 14px; padding: 13px 15px;
+  transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+}
+.val-pill10:hover { transform: translateY(-3px); box-shadow: 0 10px 22px rgba(6,78,75,.10); border-color: #0a6c66; }
+.val-pill10 strong { display: block; font-size: 1.25rem; color: #064e4b; letter-spacing: -.03em; line-height: 1.15; }
+.val-pill10.v-gold { background: linear-gradient(145deg, #fffdf7, #fdf3de); border-color: #e4cc97; }
+.val-pill10.v-gold strong { color: #8c5c12; }
+.val-pill10.v-coral { background: linear-gradient(145deg, #fff9f8, #fcece9); border-color: #e7bdb6; }
+.val-pill10.v-coral strong { color: #9c2f24; }
+.val-pill10 span { display: block; font-size: .8rem; color: var(--muted); margin-top: 3px; }
+
+/* 2) Drei Kurszeiten */
+.lifestyle-grid10 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 20px 0 16px; }
+.life-card10 {
+  position: relative; display: flex; flex-direction: column; gap: 6px; text-decoration: none;
+  padding: 18px 18px 16px; border-radius: 16px; border: 1.5px solid #c9ddd7; background: #fff;
+  color: var(--ink); overflow: hidden;
+  transition: transform .24s ease, box-shadow .24s ease, border-color .24s ease;
+}
+.life-card10:before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: #0a6c66; }
+.life-card10.early10:before { background: linear-gradient(90deg, #d99b38, #f0c46b); }
+.life-card10.owl10:before   { background: linear-gradient(90deg, #064e4b, #1d8a82); }
+.life-card10.wknd10:before  { background: linear-gradient(90deg, #a83c31, #d96b59); }
+.life-card10:hover { transform: translateY(-5px); box-shadow: 0 14px 28px rgba(6,78,75,.13); border-color: #064e4b; }
+.life-tag10 {
+  display: inline-flex; align-items: center; gap: 6px; align-self: flex-start;
+  font-size: .74rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase;
+  padding: 4px 10px; border-radius: 999px; background: #edf6f2; color: #064e4b;
+}
+.early10 .life-tag10 { background: #fdf3de; color: #8c5c12; }
+.owl10 .life-tag10   { background: #e1f1ef; color: #064e4b; }
+.wknd10 .life-tag10  { background: #fbeae7; color: #9c2f24; }
+.life-card10 strong { font-size: 1.08rem; color: var(--ink); }
+.life-card10 .life-time10 { font-weight: 700; font-size: .88rem; color: #0a6c66; }
+.life-card10 small { font-size: .82rem; color: var(--muted); line-height: 1.45; }
+
+/* 3) B1 Doors Opened Grid */
+.doors-grid10 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 22px; }
+.door-card10 {
+  background: #fff; border: 1px solid #d1e0da; border-radius: 16px; padding: 18px 17px;
+  border-top: 3px solid #0a6c66;
+  transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+}
+.door-card10:nth-child(2) { border-top-color: #bb8739; }
+.door-card10:nth-child(3) { border-top-color: #16363d; }
+.door-card10:nth-child(4) { border-top-color: #a83c31; }
+.door-card10:hover { transform: translateY(-4px); box-shadow: 0 12px 26px rgba(22,54,61,.09); }
+.door-ico10 {
+  width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center;
+  background: #eaf4f0; color: #064e4b; font-size: 1.15rem; margin-bottom: 10px;
+}
+.door-card10 h3 { font-size: 1.05rem; margin: 0 0 6px; }
+.door-card10 p { font-size: .86rem; color: var(--muted); margin: 0; line-height: 1.55; }
+
+/* 4) Lehrerin */
+.teacher-card.teacher-spotlight10 {
+  position: relative; overflow: hidden;
+  background: linear-gradient(135deg, #ffffff 0%, #f9f6ed 58%, #edf6f2 100%);
+  border: 1.5px solid #c5dbd3;
+  box-shadow: 0 16px 38px rgba(6,78,75,.09);
+  padding: 32px 36px;
+}
+.teacher-visual10 { position: relative; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.teacher-photo.halo10 {
+  width: 152px; height: 152px; position: relative;
+  box-shadow: 0 0 0 5px #fff, 0 0 0 8px #0a6c66, 0 14px 28px rgba(6,78,75,.18);
+  transition: transform .3s ease;
+}
+.teacher-spotlight10:hover .teacher-photo.halo10 { transform: scale(1.03); }
+.teacher-badge10 {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 4px 11px; border-radius: 999px; font-size: .74rem; font-weight: 800;
+  background: #064e4b; color: #f6e7c1; letter-spacing: .03em; white-space: nowrap;
+}
+.teacher-arrow-wrap10 { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.teacher-arrow-img10 { width: 64px; height: 34px; display: block; flex: none; }
+.teacher-pills10 { display: flex; flex-wrap: wrap; gap: 7px; margin: 14px 0 4px; }
+.teacher-pills10 span {
+  font-size: .8rem; font-weight: 650; padding: 4px 11px; border-radius: 999px;
+  background: #ffffff; border: 1px solid #c4dbd3; color: #16363d;
+}
+
+/* 5) Sprachschule */
+.guidance-banner10 {
+  display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, .9fr); gap: 26px; align-items: center;
+  padding: 28px 32px; border-radius: 22px;
+  background: linear-gradient(135deg, #064e4b 0%, #10393e 100%); color: #fff;
+  box-shadow: 0 16px 36px rgba(6,78,75,.18);
+}
+.guidance-banner10 .eyebrow { color: #f0d39a; margin-bottom: 8px; }
+.guidance-banner10 h2 { color: #fff; margin-bottom: 10px; max-width: 24ch; }
+.guidance-banner10 p { color: #d8ebe5; margin-bottom: 14px; }
+.guidance-side10 {
+  background: rgba(255,255,255,0.09); border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 16px; padding: 20px 22px;
+}
+.guidance-side10 strong { color: #f6e1b2; display: block; margin-bottom: 6px; font-size: 1rem; }
+.guidance-side10 p { font-size: .9rem; margin-bottom: 16px; }
+.guidance-btn10 {
+  background: #f0d39a; color: #16363d; border-color: #f0d39a; font-weight: 800;
+}
+.guidance-btn10:hover { background: #fff; border-color: #fff; color: #064e4b; }
+
+/* 6) Erfahrung der Lehrerin */
+.persp-grid10 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin: 22px 0; }
+.persp-card10 {
+  background: #fff; border: 1px solid #d1e0da; border-radius: 16px; padding: 20px 22px;
+  border-top: 3px solid #bb8739;
+}
+.persp-card10:nth-child(2) { border-top-color: #0a6c66; }
+.persp-card10:nth-child(3) { border-top-color: #a83c31; }
+.persp-card10 h3 { font-size: 1.12rem; margin: 6px 0 8px; }
+.persp-card10 p { font-size: .9rem; color: var(--muted); margin: 0; }
+
+/* Responsive */
+@media (max-width: 960px) {
+  .value-strip10, .doors-grid10 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lifestyle-grid10, .persp-grid10, .guidance-banner10 { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .value-strip10, .doors-grid10 { grid-template-columns: 1fr; }
+  .teacher-card.teacher-spotlight10 { padding: 22px; }
+  .teacher-photo.halo10 { width: 120px; height: 120px; }
+  .teacher-arrow-img10 { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .val-pill10, .life-card10, .door-card10, .teacher-photo.halo10 { transition: none !important; transform: none !important; }
+}
+
+.teacher-arrow-wrap10 .eyebrow { margin: 0; }
+
+/* 7) Kurs-Finder */
+.kf-box10 {
+  background: linear-gradient(135deg, #ffffff 0%, #f1f8f5 100%);
+  border: 1.5px solid #b8d6cc; border-radius: 22px; padding: 28px 30px;
+  box-shadow: 0 14px 34px rgba(6,78,75,.08);
+}
+.kf-controls10 { display: grid; grid-template-columns: 1fr 1.45fr; gap: 18px; margin: 18px 0 22px; }
+.kf-group10 { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+.kf-label10 { display: block; font-size: .875rem; font-weight: 800; text-transform: uppercase; letter-spacing: .09em; color: var(--teal); margin-bottom: 10px; }
+.kf-btns10 { display: flex; flex-wrap: wrap; gap: 8px; }
+.kf-btn10 {
+  border: 1.5px solid #b9cfc7; background: #f8fbfa; color: var(--ink);
+  border-radius: 10px; padding: 9px 14px; font-size: .86rem; font-weight: 700; min-height: 44px;
+  transition: .16s ease;
+}
+.kf-btn10:hover { border-color: var(--teal); background: #eaf5f1; }
+.kf-btn10.is-active { background: var(--deep); color: #fff; border-color: var(--deep); box-shadow: 0 6px 14px rgba(6,78,75,.2); }
+.kf-result10 {
+  background: #fff; border: 1.5px solid #0a6c66; border-radius: 16px; padding: 22px 24px;
+}
+.kf-result10 h3 { margin: 0 0 14px; color: var(--deep); font-size: 1.28rem; }
+.kf-grid10 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 20px; margin-bottom: 14px; }
+.kf-item10 { border-top: 1px solid var(--line); padding-top: 10px; }
+.kf-item10 dt { font-size: .875rem; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: var(--teal); }
+.kf-item10 dd { margin: 4px 0 0; font-size: .94rem; color: var(--ink); font-weight: 600; }
+.kf-note10 { font-size: .88rem; color: var(--muted); background: #f6f4ec; border-left: 3px solid var(--gold); padding: 11px 14px; border-radius: 8px; margin: 0 0 16px; }
+@media (max-width: 820px) { .kf-controls10, .kf-grid10 { grid-template-columns: 1fr; } .kf-box10 { padding: 20px; } }
+@media (prefers-reduced-motion: reduce) { .kf-btn10 { transition: none; } }
+
+/* Kurszeiten ueber die ganze Kartenbreite, Links und Bildtexte im Schulkasten */
+.journey-card09 > .lifestyle-grid10 { grid-column: 1 / -1; margin: 0; }
+.journey-card09 .life-card10 { min-width: 0; }
+.journey-card09 figcaption.source-note, .kaffee-art09 figcaption.source-note { margin: 0; padding: 8px 12px; }
+.guidance-banner10 .source-note { margin: 0; color: #d8ebe5; }
+.guidance-banner10 .source-note a { color: #f6e1b2; }

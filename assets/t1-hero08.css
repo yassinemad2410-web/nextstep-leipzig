@@ -1,4 +1,4 @@
-/* Literal T1-A hero declarations from snapshot10, scoped to Home. */
+/* Erste Ansicht der Startseite */
 body.testtreu-home .hero h1,body.testtreu-home .hero h2,body.testtreu-home .hero h3,body.testtreu-home .hero p{margin-top:0}
 body.testtreu-home .hero h1,body.testtreu-home .hero h2,body.testtreu-home .hero h3{line-height:1.1;letter-spacing:-.045em}
 body.testtreu-home .hero h1{font-size:clamp(2.7rem,5.9vw,5.6rem);max-width:15ch;font-weight:720;margin-bottom:25px}
@@ -50,4 +50,4 @@ body.testtreu-home .hero{padding:20px 0}
 body.testtreu-home .hero-art{min-height:230px}
 body.testtreu-home .hero-with-art{display:block}
 body.testtreu-home .hero h1{font-size:38pt}}
-body.testtreu-home .hero .actions [data-ab-target]{width:252px;max-width:100%;justify-content:space-between}
+body.testtreu-home .hero .actions [data-hauptweg]{width:252px;max-width:100%;justify-content:space-between}
